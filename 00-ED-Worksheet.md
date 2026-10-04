@@ -3,6 +3,8 @@
 
 This master index directory contains the foundational engineering design documentation for the mechatronic perpetual calendar project. Please navigate through the links below to access the specific worksheets for Review 1.
 
+[Market Research : (Existing products) ](Research)
+
 [ED-1 Worksheet: Problem Definition and Market Research](ED-1-Worksheet)
 
 [ED-2 Worksheet: Morphological Chart and Concept Sketches](ED-2-Worksheet)
