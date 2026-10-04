@@ -5,25 +5,25 @@ To engineer a robust mechatronic system, it is necessary to distinctly separate 
 
 | Serial No. | Functions from User Perspective | Functions from Designer Perspective |
 | :--- | :--- | :--- |
-| 1 | display the current date[cite: 17] | actuate stepper motors to position physical dials correctly[cite: 17] |
-| 2 | display the day of the week[cite: 17] | process Zeller's congruence algorithm to drive the day indicator[cite: 17] |
-| 3 | month selection[cite: 17] | process physical rotary encoder signals to navigate month arrays[cite: 17] |
-| 4 | year selection[cite: 17] | process tactile push-button inputs to increment or decrement the active year[cite: 17] |
-| 5 | determines the correct date for the selected month and year[cite: 17] | restrict motor actuation beyond valid date ranges to prevent mechanical jamming[cite: 17] |
-| 6 | leap year adjustment[cite: 17] | execute logic algorithms to automatically alter February's physical step count[cite: 17] |
-| 7 | month end detection[cite: 17] | implement closed-loop sensor feedback to safely reset motor positions[cite: 17] |
-| 8 | day and date matching[cite: 17] | utilise Hall effect sensors for absolute zero-position calibration upon startup[cite: 17] |
-| 9 | previous month navigation[cite: 17] | reverse motor polarity to physically rotate mechanical dials backwards[cite: 17] |
-| 10 | next month navigation[cite: 17] | initiate forward motor actuation for advancing the mechanical display[cite: 17] |
-| 11 | previous year navigation[cite: 17] | process decrement signals safely within the microcontroller memory limits[cite: 17] |
-| 12 | next year navigation[cite: 17] | maintain temporal data accuracy using a battery-backed real-time clock module[cite: 17] |
-| 13 | compact design which occupies less space[cite: 17] | arrange concentric mechanical dials to minimise the overall physical footprint[cite: 17] |
-| 14 | portable use[cite: 17] | select lightweight acrylic or foam board materials to reduce overall mass[cite: 17] |
-| 15 | low maintenance operation[cite: 17] | regulate DC power supply to ensure sufficient torque and prevent motor stall[cite: 17] |
-| 16 | easy to read display[cite: 17] | illuminate the mechanical viewing window using internal light emitting diodes[cite: 17] |
-| 17 | error free date display[cite: 17] | implement optical sensors to perfectly align display elements with the outer casing[cite: 17] |
-| 18 | long term usability[cite: 17] | mount all electronic and mechanical components securely on a rigid internal chassis[cite: 17] |
-| 19 | easy date adjustment[cite: 17] | ensure smooth mechanical power transmission through carefully calculated gear ratios[cite: 17] |
+| 1 | display the current date | actuate stepper motors to position physical dials correctly |
+| 2 | display the day of the week | process Zeller's congruence algorithm to drive the day indicator |
+| 3 | month selection | process physical rotary encoder signals to navigate month arrays |
+| 4 | year selection | process tactile push-button inputs to increment or decrement the active year |
+| 5 | determines the correct date for the selected month and year | restrict motor actuation beyond valid date ranges to prevent mechanical jamming |
+| 6 | leap year adjustment | execute logic algorithms to automatically alter February's physical step count |
+| 7 | month end detection | implement closed-loop sensor feedback to safely reset motor positions |
+| 8 | day and date matching | utilise Hall effect sensors for absolute zero-position calibration upon startup |
+| 9 | previous month navigation | reverse motor polarity to physically rotate mechanical dials backwards |
+| 10 | next month navigation | initiate forward motor actuation for advancing the mechanical display |
+| 11 | previous year navigation | process decrement signals safely within the microcontroller memory limits |
+| 12 | next year navigation | maintain temporal data accuracy using a battery-backed real-time clock module |
+| 13 | compact design which occupies less space | arrange concentric mechanical dials to minimise the overall physical footprint |
+| 14 | portable use | select lightweight acrylic or foam board materials to reduce overall mass |
+| 15 | low maintenance operation | regulate DC power supply to ensure sufficient torque and prevent motor stall |
+| 16 | easy to read display | illuminate the mechanical viewing window using internal light emitting diodes |
+| 17 | error free date display | implement optical sensors to perfectly align display elements with the outer casing |
+| 18 | long term usability | mount all electronic and mechanical components securely on a rigid internal chassis |
+| 19 | easy date adjustment | ensure smooth mechanical power transmission through carefully calculated gear ratios |
 
 ## 2. Morphological Chart
 The morphological matrix allows the design team to visualise the multiple physical and electronic pathways available to solve each isolated engineering sub-function. 
@@ -37,13 +37,13 @@ By combining the different physical means established in the morphological chart
 
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | adjust the day[cite: 19] | Tactile push button increment[cite: 19] | Rotary encoder scroll selection[cite: 19] | Capacitive touch interface[cite: 19] | Matrix keypad direct entry[cite: 19] |
-| 2 | adjust the date[cite: 19] | Microcontroller variable update[cite: 19] | RTC internal register overwrite[cite: 19] | Auto-sync via Wi-Fi module[cite: 19] | Potentiometer analog mapping[cite: 19] |
-| 3 | adjust the month without error[cite: 19] | Software array boundary logic[cite: 19] | RTC integrated month tracking[cite: 19] | Network time server extraction[cite: 19] | Pre-programmed EEPROM lookup[cite: 19] |
-| 4 | account for leap year[cite: 19] | Modulo 4 software algorithm[cite: 19] | DS3231 hardware compensation[cite: 19] | Cloud server automatic adjustment[cite: 19] | Standard C time library logic[cite: 19] |
-| 5 | determine correct date for selected month and year[cite: 19] | Zeller's congruence calculation[cite: 19] | I2C bus data retrieval[cite: 19] | Network time protocol decoding[cite: 19] | Algorithm subroutine processing[cite: 19] |
-| 6 | repeat the calender cycle[cite: 19] | Infinite software while loop[cite: 19] | Continuous RTC battery backup[cite: 19] | Periodic internet synchronisation[cite: 19] | Hardware timer interrupt[cite: 19] |
-| 7 | provide easy resetting[cite: 19] | Hardware reset pin switch[cite: 19] | Software default state subroutine[cite: 19] | Remote web interface button[cite: 19] | Power supply cycle toggle[cite: 19] |
+| 1 | adjust the day | Tactile push button increment | Rotary encoder scroll selection | Capacitive touch interface | Matrix keypad direct entry |
+| 2 | adjust the date | Microcontroller variable update | RTC internal register overwrite | Auto-sync via Wi-Fi module | Potentiometer analog mapping |
+| 3 | adjust the month without error | Software array boundary logic | RTC integrated month tracking | Network time server extraction | Pre-programmed EEPROM lookup |
+| 4 | account for leap year | Modulo 4 software algorithm | DS3231 hardware compensation | Cloud server automatic adjustment | Standard C time library logic |
+| 5 | determine correct date for selected month and year | Zeller's congruence calculation | I2C bus data retrieval | Network time protocol decoding | Algorithm subroutine processing |
+| 6 | repeat the calender cycle | Infinite software while loop | Continuous RTC battery backup | Periodic internet synchronisation | Hardware timer interrupt |
+| 7 | provide easy resetting | Hardware reset pin switch | Software default state subroutine | Remote web interface button | Power supply cycle toggle |
 
 ## 4. Function Tree
 
