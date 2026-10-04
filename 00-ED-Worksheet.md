@@ -3,7 +3,7 @@
 
 This master index directory contains the foundational engineering design documentation for the mechatronic perpetual calendar project. Please navigate through the links below to access the specific worksheets for Review 1.
 
-[Team Information : ]
+[Team Information : Members](Information)
 
 [Market Research : (Existing products) ](Research)
 
