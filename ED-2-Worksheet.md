@@ -28,8 +28,7 @@ To engineer a robust mechatronic system, it is necessary to distinctly separate 
 ## 2. Morphological Chart
 The morphological matrix allows the design team to visualise the multiple physical and electronic pathways available to solve each isolated engineering sub-function. 
 
-<img width="1482" height="478" alt="image" src="https://github.com/user-attachments/assets/762963db-2a26-45ed-ad10-394dd11bad90" />
-
+<img width="1402" height="630" alt="image" src="https://github.com/user-attachments/assets/22eedbad-f396-4fd6-acaa-97ad12d8c39e" />
 ## 3. Concept Design 
 
 *(Upload the scanned image files of your four hand-drawn conceptual sketches directly into this space. Ensure that each team member's unique 2D sketch clearly reveals the internal mechanisms, such as gears, motors, and electronic boards, to the academic evaluators.)*
@@ -48,6 +47,5 @@ By combining the different physical means established in the morphological chart
 
 ## 4. Function Tree
 
-<img width="470" height="285" alt="image" src="https://github.com/user-attachments/assets/d18ce18f-06d8-447d-81da-4c8ca17424d7" />
-
+<img width="1020" height="575" alt="image" src="https://github.com/user-attachments/assets/7e690b62-5299-4a10-ac1b-b1e298a9afc4" />
 The internal functional logic of the mechatronic calendar relies on a structured hierarchy to effectively partition the complex processing load. [insert footnote 4 here] The primary node of the mechatronic perpetual calendar branches into three vital operational arms[cite: 18]. The first arm handles taking user inputs, which further divides into the sub-tasks of adjusting the day, adjusting the date, and adjusting the month cleanly[cite: 18]. The central processing arm is responsible for doing the brain work, specifically configured to account for leap year algorithms and to determine the correct date[cite: 18]. Finally, the physical actuation arm is assigned to output and maintenance, which encompasses repeating the calendar cycle, providing easy resetting capabilities, and running the physical display mechanism for the end-user[cite: 18].
