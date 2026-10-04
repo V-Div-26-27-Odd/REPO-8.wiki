@@ -1,9 +1,5 @@
 # ED-1 Worksheet: Problem Definition and Market Research
 
-## Market Research (Existing Products)
-*(Upload your pictures of existing calendars here by dragging and dropping the image files directly into this editor.)*
-
-
 ## A. Questions and Answers Analysis
 | Questions | Answers | Objective | Function | Constraint |
 | :--- | :--- | :--- | :--- | :--- |
