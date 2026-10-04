@@ -1,9 +1,8 @@
 # ED-1 Worksheet: Problem Definition and Market Research
 
-## A. Market Research (Existing Products)
+## Market Research (Existing Products)
 *(Upload your pictures of existing calendars here by dragging and dropping the image files directly into this editor.)*
 
-# ED-1 Worksheet: Problem Definition and Market Research
 
 ## A. Questions and Answers Analysis
 | Questions | Answers | Objective | Function | Constraint |
@@ -42,5 +41,3 @@ The project has strict physical and electrical limitations. A regulated DC power
 
 ## C. Final Problem Definition
 The engineering problem is to design and manufacture a reusable electromechanical perpetual calendar based on the Gregorian system that brings together physical movements, electronic circuits, and software programming. The machine must use a central microcontroller running Zeller's congruence to calculate days and leap years, and command stepper motors to move physical dials or sliding mechanisms to show the correct date. The system is constrained to use a regulated DC power supply, lightweight materials like acrylic or plywood, and sensor feedback systems including optical encoders and hall effect sensors to ensure the mechanical parts do not miss steps and always align perfectly with the viewing window. The final product must give the user a tactile interface to navigate months while automatically preventing invalid date inputs and retaining time data during power failures.
-## C. Final Problem Definition
-To design, fabricate, and program a network-synchronized mechatronic perpetual calendar utilizing an ESP32 microcontroller architecture. The prototype must autonomously track and update the date without manual user intervention or chemical battery backups, while physically integrating a standardized 160x150x60mm modular electronics kit within a safely ventilated, 3D-printable custom enclosure.
