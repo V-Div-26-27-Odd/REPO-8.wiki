@@ -1,6 +1,7 @@
 * [Home](Home)
 * [00 ED Worksheet](00-ED-Worksheet)
 * [Information](Information)
+* [Market Research](Market Research)
 * [ED 1 Worksheet](ED-1-Worksheet)
 * [ED 2 Worksheet](ED-2-Worksheet)
 * [ED 3 Worksheet](ED-3-Worksheet)
