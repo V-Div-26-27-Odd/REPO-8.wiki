@@ -23,13 +23,7 @@
 | 18. diffrence between normal calender and perpetual calender | the mechatronic calendar automatically moves its physical parts indefinitely, whereas ordinary calendars are thrown away | ✔ | | |
 | 19. what meterials would reduce the weight of calender? | meterials like foam board, plywood,aluminium sheet,acrylic sheet can be used | | | ✔ |
 | 20. what is primary learning outcome of this project | connecting mechanical movements, electronic circuits, and programming to solve a physical problem | ✔ | | |
-<tr>
-  <td>21. How is the daily temporal state (AM/PM) visualised?</td>
-  <td>A simple gear train drives a physical rotating disc displaying day (sun) and night (moon) graphics based on a 12-hour actuation cycle.</td>
-  <td>✔️</td>
-  <td>✔️</td>
-  <td></td>
-</tr>
+| 21. How is the daily temporal state (AM/PM) visualised?| A simple gear train drives a physical rotating disc displaying day (sun) and night (moon) graphics based on a 12-hour actuation cycle.| ✔ | ✔ |
 
 ## B. Problem Definition Parameters
 
