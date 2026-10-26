@@ -46,3 +46,10 @@ The Pugh decision matrix acts as a mathematical evaluation tool to select the op
 | | Portability | s | Functions as a standalone local device without network restrictions. |
 | | Use of standard parts | + | Utilises standard C programming libraries and pre-programmed EEPROM. |
 | | Cost | - | Additional interface hardware components elevate the final prototype cost. |
+<h3>5. Result and Conclusion</h3>
+
+<p>Based on the Pugh Chart evaluation, Design 3 obtained the highest net score of 11, followed by Design 2 and Design 4 with 7, and Design 1 with 0[cite: 4].</p>
+
+<p>Design 3, which integrates an ESP32 microcontroller, a digital TFT display interface, and a stepper motor driving a simple gear train for mechanical diurnal phase indication, is the preferred concept based on the selected objectives and assigned weights[cite: 3, 16, 22].</p>
+
+<p>The Pugh Chart provides a structured comparison of the alternative concepts and helps identify a suitable design for further development[cite: 22].</p>
