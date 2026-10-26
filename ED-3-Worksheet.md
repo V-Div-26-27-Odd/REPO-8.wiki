@@ -46,6 +46,7 @@ The Pugh decision matrix acts as a mathematical evaluation tool to select the op
 | | Portability | s | Functions as a standalone local device without network restrictions. |
 | | Use of standard parts | + | Utilises standard C programming libraries and pre-programmed EEPROM. |
 | | Cost | - | Additional interface hardware components elevate the final prototype cost. |
+
 ##<h3>5. Result and Conclusion</h3>
 
 <p>Based on the Pugh Chart evaluation, Design 3 obtained the highest net score of 11, followed by Design 2 and Design 4 with 7, and Design 1 with 0.</p>
