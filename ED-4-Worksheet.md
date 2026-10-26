@@ -30,13 +30,14 @@ To guarantee that the physical prototype will assemble and function correctly wi
 The electronic and control unit acts as the primary brain of the calendar. Spatially, it is stacked alongside the mechanical display and fully enclosed within the power unit casing. It fundamentally sends pulse-width modulation signals to accurately calculate data and actuate the physical display, while simultaneously receiving essential user inputs and direct current power via standard wired connections from the third subsystem. This configuration safely enables easy resetting and ensures the perpetual cycle operates indefinitely.
 
 **Second Interaction Block (Subsystem 2: Mechanical Display Unit)**
+
 | Subsystem 2 | Subsystem 1 | Subsystem 3 | Interaction Details |
 | :--- | :--- | :--- | :--- |
-| **Spatial** | adjacent | supported | sends feedback signal for calibration & homing after leap year |
-| **Data** | feedback | none | no data, only load transfer |
+| **Spatial** | adjacent | supported | houses the simple gear train & day/night disc; sends feedback signal for calibration & homing after leap year |
+| **Data** | feedback | none | receives motor actuation pulses every 12 hours from s1; no data, only load transfer |
 | **Material** | signal | load | plywood/acrylic carrier used & gives display window |
 
-The mechanical display unit serves as the physical output mechanism. It is placed adjacent to the control board and physically supported by the third subsystem. Critically, it sends a continuous feedback signal back to the first subsystem for precise calibration and homing procedures, particularly after a leap year adjustment. While there is no data exchange with the structural housing, a physical load transfer occurs, relying on a plywood or acrylic carrier to securely hold the mechanical parts and provide a clear display window for the user.
+The mechanical display unit serves as the physical output mechanism, which now incorporates a simple gear train to actuate a rotating day and night phase indicator. It is placed adjacent to the control board and physically supported by the third subsystem. Critically, it receives precisely timed twelve-hour actuation pulses from the primary microcontroller to drive the gear mechanism, while continuously sending a feedback signal back to the first subsystem for precise calibration and homing procedures, particularly after a leap year adjustment. While there is no data exchange with the structural housing, a physical load transfer occurs, relying on a plywood or acrylic carrier to securely hold the mechanical gear parts and provide a clear display window for the user to observe the kinetic diurnal cycle alongside the primary digital interface.
 
 **Third Interaction Block (Subsystem 3: User Interface & Power Unit)**
 | Subsystem 3 | Subsystem 1 | Subsystem 2 | Interaction Details |
