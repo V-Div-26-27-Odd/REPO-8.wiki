@@ -6,6 +6,7 @@ The fundamental need statement for this engineering exploration project is to de
 ## 2. Conceptual 2D Sketches
 
 <img width="1024" height="765" alt="image" src="https://github.com/user-attachments/assets/f212863e-9617-49d0-96f4-80448d8fe11e" />
+
 ## 3. Pugh Decision Matrix
 
 The Pugh decision matrix acts as a mathematical evaluation tool to select the optimal mechatronic architecture.The calculations below have been independently verified: Design 3 achieves a positive score of 22 against a negative score of 11, resulting in the highest net total of 11, mathematically confirming the ESP32 network architecture as the winning concept. 
