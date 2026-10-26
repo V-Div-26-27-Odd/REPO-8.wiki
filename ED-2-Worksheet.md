@@ -32,7 +32,8 @@ The morphological matrix allows the design team to visualise the multiple physic
 <img width="1402" height="630" alt="image" src="https://github.com/user-attachments/assets/22eedbad-f396-4fd6-acaa-97ad12d8c39e" />
 ## 3. Concept Design 
 
-<img width="1024" height="1024" alt="WhatsApp Image 2026-10-26 at 15 26 55" src="https://github.com/user-attachments/assets/db2df2fe-3b58-4dac-8f59-47a7ab4d336b" />
+<img width="1024" height="765" alt="image" src="https://github.com/user-attachments/assets/419039c4-db7c-418e-b94e-ddbbc746be95" />
+
 By combining the different physical means established in the morphological chart, four distinct conceptual architectures have been synthesised.  The matrix below details how each concept mathematically and mechanically addresses the primary sub-functions of the perpetual calendar, ranging from tactile incrementation loops to advanced network synchronisation protocols. 
 
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
