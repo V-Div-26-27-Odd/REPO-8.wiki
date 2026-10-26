@@ -24,6 +24,7 @@ To engineer a robust mechatronic system, it is necessary to distinctly separate 
 | 17 | error free date display | implement optical sensors to perfectly align display elements with the outer casing |
 | 18 | long term usability | mount all electronic and mechanical components securely on a rigid internal chassis |
 | 19 | easy date adjustment | ensure smooth mechanical power transmission through carefully calculated gear ratios |
+| 20 | visual indication of day and night phase | actuate stepper motor via a simple gear train to rotate a visual indicator 180 degrees at 12-hour intervals |
 
 ## 2. Morphological Chart
 The morphological matrix allows the design team to visualise the multiple physical and electronic pathways available to solve each isolated engineering sub-function. 
