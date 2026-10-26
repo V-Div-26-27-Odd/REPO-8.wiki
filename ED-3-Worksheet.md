@@ -5,8 +5,7 @@
 The fundamental need statement for this engineering exploration project is to design and manufacture a mechatronic perpetual calendar that autonomously tracks and updates the date without manual user intervention or reliance on hazardous chemical battery backups. To quantitatively evaluate the four conceptual designs generated in the previous phase, specific objectives have been extracted from this need statement and assigned meaningful weights on a scale of one to ten. Safety is established as the most critical objective with a weight of nine, as the device must operate safely within a domestic or academic environment without leaking battery acid. Ease of use is assigned a weight of seven to ensure the final product requires minimal manual calibration. Both the use of standard mechatronic parts and the overall manufacturing cost are given a weight of six to reflect the constraints of the institutional modular kit. Finally, portability is assigned a weight of five, as the calendar is primarily intended to be a stationary desktop device rather than a mobile unit. 
 ## 2. Conceptual 2D Sketches
 
-<img width="1024" height="914" alt="image" src="https://github.com/user-attachments/assets/952d650c-f997-489d-97a3-7decf29dc618" />
-
+<img width="1024" height="1024" alt="WhatsApp Image 2026-10-26 at 15 26 55" src="https://github.com/user-attachments/assets/be8d909e-bfbe-4ad4-8384-cc56c8949a67" />
 ## 3. Pugh Decision Matrix
 
 The Pugh decision matrix acts as a mathematical evaluation tool to select the optimal mechatronic architecture. [insert footnote 4 here] The calculations below have been independently verified: Design 3 achieves a positive score of 22 against a negative score of 11, resulting in the highest net total of 11, mathematically confirming the ESP32 network architecture as the winning concept. 
