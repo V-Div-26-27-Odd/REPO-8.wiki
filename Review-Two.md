@@ -67,7 +67,7 @@ The following images document the CAD models and components for the perpetual ca
 | 12 | Perfboard | Permanent Assembly | 1 |
 | 13 | Capacitor | 1000 uF, 16V | 1 |
 
-
+![BIM]
 <img width="950" height="760" alt="image" src="https://github.com/user-attachments/assets/f2447cf0-f7c8-4dbe-961f-ee12804402c4" />
 
 
@@ -85,7 +85,7 @@ The following images document the CAD models and components for the perpetual ca
 | 5V 2A Power Adapter / USB-C Breakout | 1 | 150-200 |
 | Breadboard, Jumper Wires & Perfboard | 1 Set | 100-150 |
 | **Total Estimated Budget** | | **~1,940-2,680** |
-
+![Cost Estimation]
 <img width="1002" height="837" alt="image" src="https://github.com/user-attachments/assets/7cd14110-c2f3-4d92-824e-09f2bab9f09f" />
 
 ## System Architecture & Flowchart
@@ -104,5 +104,5 @@ Core 1: Actuation & Sensing
 - Check Homing Sensor -> Index Position Reached?
 - Operate Stepper Motor (Day/Night Function)
 - Update Display with New Date
-
+![Flow chart]
 <img width="606" height="787" alt="image" src="https://github.com/user-attachments/assets/a298b2c1-1d06-40c2-9048-d25b774ddb78" />
