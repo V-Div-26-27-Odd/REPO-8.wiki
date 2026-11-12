@@ -45,3 +45,57 @@ The following images document the CAD models and components for the perpetual ca
 ## Main Body
 ![Main Body]
 <img width="1917" height="1198" alt="Screenshot 2026-11-12 100656" src="https://github.com/user-attachments/assets/dd6f92b9-adc5-4d00-8e02-23091fef46b9" />
+## Circuit Diagram
+![Circuit Diagram]
+<img width="1917" height="1198" alt="Screenshot 2026-11-12 100546" src="https://github.com/user-attachments/assets/76b0d3ab-7edc-4f40-a0cf-7f2e121f2c21" />
+
+## Bill of Materials
+
+| Sr. No. | Component Name | Specification | Quantity |
+| :--- | :--- | :--- | :--- |
+| 1 | ESP32 Development board | ESP32-WROOM-32, 30 pin | 1 |
+| 2 | TFT LCD display | 2.8 inch SPI, ILI9341, 240x320 | 1 |
+| 3 | Stepper Motor | 28BYJ-48, 5V | 1 |
+| 4 | Motor Driver | ULN2003 Driver Board | 1 |
+| 5 | RTC Module | DS3231 high-precision RTC | 1 |
+| 6 | Homing Sensor | Micro limit switch / A3144 | 1 |
+| 7 | Tactile Push buttons | 6mm tact switches | 4 |
+| 8 | USB-C Connector | USB-C Breakout | 1 |
+| 9 | Power Adapter | 5V, 2A DC Adapter | 1 |
+| 10 | Bread board | Circuit prototyping | 1 |
+| 11 | Jumper wires | Male to Male / Female | 1 Set |
+| 12 | Perfboard | Permanent Assembly | 1 |
+| 13 | Capacitor | 1000 uF, 16V | 1 |
+
+## Cost Breakdown
+
+| Component | Quantity | Estimated Price (INR) |
+| :--- | :--- | :--- |
+| ESP32 WROOM-32 Board | 1 | 280-490 |
+| 2.8 inch SPI TFT LCD (ILI9341) | 1 | 1,000-1,300 |
+| 3.4 inch TFT LCD Display | 1 | 1,000-1,300 |
+| 28BYJ-48 Stepper Motor + ULN2003 Driver | 1 | 120-160 |
+| DS3231 High-Precision RTC Module | 1 | 240-290 |
+| Microswitch / Hall-Effect Homing Sensor | 1 | 30-50 |
+| Tactile Push Buttons (4-pack) | 4 | 20-40 |
+| 5V 2A Power Adapter / USB-C Breakout | 1 | 150-200 |
+| Breadboard, Jumper Wires & Perfboard | 1 Set | 100-150 |
+| **Total Estimated Budget** | | **~1,940-2,680** |
+
+
+## System Architecture & Flowchart
+
+Start -> Initialize System -> Get Time -> Display Calendar
+
+(Splits into Dual-Core Parallel Processing)
+
+Core 0: Connectivity & UI
+- Maintain Wi-Fi Connection
+- Sync with NTP (every 24h)
+- Handle Buttons
+- Refresh TFT Display
+
+Core 1: Actuation & Sensing
+- Check Homing Sensor -> Index Position Reached?
+- Operate Stepper Motor (Day/Night Function)
+- Update Display with New Date
