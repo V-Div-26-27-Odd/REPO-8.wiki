@@ -86,10 +86,10 @@ The following images document the CAD models and components for the perpetual ca
 | Breadboard, Jumper Wires & Perfboard | 1 Set | 100-150 |
 | **Total Estimated Budget** | | **~1,940-2,680** |
 
-![Cost Estimation]
+
 <img width="1002" height="837" alt="image" src="https://github.com/user-attachments/assets/7cd14110-c2f3-4d92-824e-09f2bab9f09f" />
 
-#FLOW CHART
+## Flow Chart
 <img width="964" height="1600" alt="WhatsApp Image 2026-11-19 at 9 54 36 AM" src="https://github.com/user-attachments/assets/d30e4c6a-304f-4097-bb7b-6c71a880aa76" />
 
 
