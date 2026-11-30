@@ -78,8 +78,6 @@ The following images document the CAD models and components for the perpetual ca
 | ESP32 WROOM-32 Board | 1 | 280-490 |
 | 2.8 inch SPI TFT LCD (ILI9341) | 1 | 1,000-1,300 |
 | 3.4 inch TFT LCD Display | 1 | 1,000-1,300 |
-<img width="964" height="1600" alt="WhatsApp Image 2026-11-19 at 9 54 36 AM" src="https://github.com/user-attachments/assets/445a6fec-097d-4a7c-90c0-c0941c7cbda6" />
-
 | 28BYJ-48 Stepper Motor + ULN2003 Driver | 1 | 120-160 |
 | DS3231 High-Precision RTC Module | 1 | 240-290 |
 | Microswitch / Hall-Effect Homing Sensor | 1 | 30-50 |
