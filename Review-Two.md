@@ -45,6 +45,7 @@ The following images document the CAD models and components for the perpetual ca
 ## Main Body
 
 <img width="1917" height="1198" alt="Screenshot 2026-11-12 100656" src="https://github.com/user-attachments/assets/dd6f92b9-adc5-4d00-8e02-23091fef46b9" />
+
 ## Circuit Diagram
 
 <img width="1917" height="1198" alt="Screenshot 2026-11-12 100546" src="https://github.com/user-attachments/assets/76b0d3ab-7edc-4f40-a0cf-7f2e121f2c21" />
