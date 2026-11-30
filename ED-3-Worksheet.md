@@ -3,6 +3,7 @@
 ## 1. Need Statement and Evaluation Objectives
 
 The fundamental need statement for this engineering exploration project is to design and manufacture a mechatronic perpetual calendar that autonomously tracks and updates the date without manual user intervention or reliance on hazardous chemical battery backups. To quantitatively evaluate the four conceptual designs generated in the previous phase, specific objectives have been extracted from this need statement and assigned meaningful weights on a scale of one to ten. Safety is established as the most critical objective with a weight of nine, as the device must operate safely within a domestic or academic environment without leaking battery acid. Ease of use is assigned a weight of seven to ensure the final product requires minimal manual calibration. Both the use of standard mechatronic parts and the overall manufacturing cost are given a weight of six to reflect the constraints of the institutional modular kit. Finally, portability is assigned a weight of five, as the calendar is primarily intended to be a stationary desktop device rather than a mobile unit. 
+
 ## 2. Conceptual 2D Sketches
 
 <img width="1024" height="765" alt="image" src="https://github.com/user-attachments/assets/f212863e-9617-49d0-96f4-80448d8fe11e" />
@@ -47,7 +48,7 @@ The Pugh decision matrix acts as a mathematical evaluation tool to select the op
 | | Use of standard parts | + | Utilises standard C programming libraries and pre-programmed EEPROM. |
 | | Cost | - | Additional interface hardware components elevate the final prototype cost. |
 
-##<h3>5. Result and Conclusion</h3>
+## 5. Result and Conclusion</h3>
 
 <p>Based on the Pugh Chart evaluation, Design 3 obtained the highest net score of 11, followed by Design 2 and Design 4 with 7, and Design 1 with 0.</p>
 
