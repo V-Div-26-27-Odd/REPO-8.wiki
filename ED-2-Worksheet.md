@@ -27,9 +27,11 @@ To engineer a robust mechatronic system, it is necessary to distinctly separate 
 | 20 | visual indication of day and night phase | actuate stepper motor via a simple gear train to rotate a visual indicator 180 degrees at 12-hour intervals |
 
 ## 2. Morphological Chart
+
 The morphological matrix allows the design team to visualise the multiple physical and electronic pathways available to solve each isolated engineering sub-function. 
 
 <img width="1402" height="630" alt="image" src="https://github.com/user-attachments/assets/22eedbad-f396-4fd6-acaa-97ad12d8c39e" />
+
 ## 3. Concept Design 
 
 <img width="1024" height="765" alt="image" src="https://github.com/user-attachments/assets/419039c4-db7c-418e-b94e-ddbbc746be95" />
