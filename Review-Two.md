@@ -78,6 +78,8 @@ The following images document the CAD models and components for the perpetual ca
 | ESP32 WROOM-32 Board | 1 | 280-490 |
 | 2.8 inch SPI TFT LCD (ILI9341) | 1 | 1,000-1,300 |
 | 3.4 inch TFT LCD Display | 1 | 1,000-1,300 |
+<img width="964" height="1600" alt="WhatsApp Image 2026-11-19 at 9 54 36 AM" src="https://github.com/user-attachments/assets/445a6fec-097d-4a7c-90c0-c0941c7cbda6" />
+
 | 28BYJ-48 Stepper Motor + ULN2003 Driver | 1 | 120-160 |
 | DS3231 High-Precision RTC Module | 1 | 240-290 |
 | Microswitch / Hall-Effect Homing Sensor | 1 | 30-50 |
@@ -88,21 +90,4 @@ The following images document the CAD models and components for the perpetual ca
 ![Cost Estimation]
 <img width="1002" height="837" alt="image" src="https://github.com/user-attachments/assets/7cd14110-c2f3-4d92-824e-09f2bab9f09f" />
 
-## System Architecture & Flowchart
 
-Start -> Initialize System -> Get Time -> Display Calendar
-
-(Splits into Dual-Core Parallel Processing)
-
-Core 0: Connectivity & UI
-- Maintain Wi-Fi Connection
-- Sync with NTP (every 24h)
-- Handle Buttons
-- Refresh TFT Display
-
-Core 1: Actuation & Sensing
-- Check Homing Sensor -> Index Position Reached?
-- Operate Stepper Motor (Day/Night Function)
-- Update Display with New Date
-![Flow chart]
-<img width="606" height="787" alt="image" src="https://github.com/user-attachments/assets/a298b2c1-1d06-40c2-9048-d25b774ddb78" />
