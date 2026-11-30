@@ -1,4 +1,4 @@
-# : Market Research (Existing Products)
+## Market Research (Existing Products)
 
 ## A. Market Research (Existing Products)
 
